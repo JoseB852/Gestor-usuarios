@@ -1,0 +1,19 @@
+.app {
+    display: flex;
+  }
+  
+  /* 🔥 IMPORTANTE: empuja el contenido */
+  .content {
+    margin-left: 250px;
+    padding: 20px;
+    width: 100%;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #0f172a, #1e293b);
+    color: white;
+    transition: margin-left 0.3s ease;
+  }
+  
+  /* cuando sidebar está cerrado */
+  .sidebar.closed ~ .content {
+    margin-left: 70px;
+  }

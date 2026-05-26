@@ -1,0 +1,224 @@
+/* CONTENEDOR */
+.users-container {
+    min-height: 100vh;
+    width: 100%;
+    padding: 20px;
+    box-sizing: border-box;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    background-image:
+        linear-gradient(
+            rgba(0, 0, 0, .45),
+            rgba(0, 0, 0, .35)
+        ),
+        url("/public/image/general.jpg");
+
+    background-size: cover;
+    background-position: center;
+}
+
+/* TITULO */
+.users-container h1 {
+    color: white;
+    margin-bottom: 20px;
+    font-size: 32px;
+    text-align: center;
+}
+
+/* WRAPPER TABLA */
+.table-wrapper {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: auto;
+
+    padding: 15px;
+    border-radius: 25px;
+
+    background: rgba(255, 255, 255, .10);
+
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+
+    border: 1px solid rgba(255, 255, 255, .25);
+
+    box-shadow: 0 8px 32px rgba(0, 0, 0, .35);
+}
+
+/* SCROLL BONITO */
+.table-wrapper::-webkit-scrollbar {
+    height: 8px;
+}
+
+.table-wrapper::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, .3);
+    border-radius: 10px;
+}
+
+/* TABLA */
+table {
+    width: 100%;
+    min-width: 950px;
+
+    border-collapse: collapse;
+
+    color: white;
+    font-size: 14px;
+}
+
+/* HEADERS Y CELDAS */
+th,
+td {
+    padding: 12px;
+    text-align: left;
+    white-space: normal;
+    vertical-align: middle;
+}
+
+/* HEADER */
+th {
+    background: rgba(255, 255, 255, .08);
+    font-weight: bold;
+}
+
+/* FILAS */
+tr {
+    border-bottom: 1px solid rgba(255, 255, 255, .15);
+    transition: .2s ease;
+}
+
+tr:hover {
+    background: rgba(255, 255, 255, .08);
+}
+
+/* ACCIONES */
+.actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* BOTONES ICONOS */
+.icon-btn {
+    background: transparent;
+    border: none;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 6px;
+
+    cursor: pointer;
+
+    border-radius: 8px;
+
+    transition: all .2s ease;
+}
+
+/* ICONOS */
+.icon-btn svg {
+    width: 20px;
+    height: 20px;
+
+    stroke: rgba(255, 255, 255, .8);
+
+    transition: all .2s ease;
+}
+
+/* HOVER EDIT */
+.icon-btn.edit:hover {
+    background: rgba(59, 130, 246, .25);
+    transform: scale(1.08);
+}
+
+.icon-btn.edit:hover svg {
+    stroke: #3b82f6;
+}
+
+/* HOVER DELETE */
+.icon-btn.delete:hover {
+    background: rgba(239, 68, 68, .25);
+    transform: scale(1.08);
+}
+
+.icon-btn.delete:hover svg {
+    stroke: #ef4444;
+}
+
+/* CLICK */
+.icon-btn:active {
+    transform: scale(.95);
+}
+
+/* RESPONSIVE LAPTOP */
+@media (max-width: 1024px) {
+
+    .users-container {
+        padding: 15px;
+    }
+
+    .table-wrapper {
+        padding: 10px;
+    }
+
+    table {
+        font-size: 13px;
+    }
+
+    th,
+    td {
+        padding: 10px;
+    }
+}
+
+/* RESPONSIVE TABLET */
+@media (max-width: 768px) {
+
+    .users-container h1 {
+        font-size: 24px;
+    }
+
+    table {
+        min-width: 850px;
+        font-size: 12px;
+    }
+
+    th,
+    td {
+        padding: 8px;
+    }
+
+    .icon-btn svg {
+        width: 18px;
+        height: 18px;
+    }
+}
+
+/* RESPONSIVE MOBILE */
+@media (max-width: 480px) {
+
+    .users-container {
+        padding: 10px;
+    }
+
+    .users-container h1 {
+        font-size: 20px;
+    }
+
+    table {
+        min-width: 800px;
+        font-size: 11px;
+    }
+
+    th,
+    td {
+        padding: 6px;
+    }
+
+    .table-wrapper {
+        border-radius: 18px;
+    }
+}

@@ -1,0 +1,114 @@
+.admin-container {
+    min-height: 100vh;
+    padding: 40px;
+
+    background:
+    linear-gradient(rgba(0,0,0,.45), rgba(0,0,0,.35)),
+    url("/public/image/general.jpg");
+
+    background-size: cover;
+    background-position: center;
+
+    color: white;
+}
+
+/* TITULO */
+.title {
+    font-size: 34px;
+    margin-bottom: 30px;
+}
+
+/* KPI CARDS */
+.grid-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    padding: 25px;
+    border-radius: 20px;
+
+    background: rgba(255,255,255,.10);
+    backdrop-filter: blur(10px);
+
+    border: 1px solid rgba(255,255,255,.2);
+
+    text-align: center;
+
+    transition: .2s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card h2 {
+    font-size: 34px;
+}
+
+/* SECCIONES */
+.section {
+    margin-top: 40px;
+}
+
+.section h2 {
+    margin-bottom: 15px;
+}
+
+/* DEPARTAMENTOS */
+.dept-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 15px;
+}
+
+.dept-card {
+    padding: 15px;
+    border-radius: 15px;
+
+    background: rgba(255,255,255,.08);
+    border: 1px solid rgba(255,255,255,.15);
+
+    display: flex;
+    justify-content: space-between;
+}
+
+/* LISTA USUARIOS */
+.list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.list-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 15px;
+
+    background: rgba(255,255,255,.08);
+    border-radius: 12px;
+    border: 1px solid rgba(255,255,255,.1);
+}
+
+.role {
+    padding: 5px 10px;
+    border-radius: 10px;
+    font-size: 12px;
+}
+
+.role.admin {
+    background: rgba(59,130,246,.3);
+}
+
+.role.employee {
+    background: rgba(34,197,94,.3);
+}
+
+/* ACTIVIDAD */
+.activity p {
+    margin: 8px 0;
+    opacity: .9;
+}
